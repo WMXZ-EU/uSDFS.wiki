@@ -21,11 +21,22 @@ by William Greiman
 
 https://github.com/greiman/SdFat
 
+To read about some discussion on SdFat and FATFS concerning speed etc go to http://forum.arduino.cc/index.php?topic=281907.0
+
+this discussion refers to Bill Greiman's own SdFat and a port of FATFS to Arduino by Jean-Michel Gallego https://github.com/gallegojm/Arduino-FatFs
+
+Meanwhile there has been some work done by both Bill and ChaN, but as the approaches differ, so will the performance.
+
+I have selected FATFS for the port as it has already implemented the exFAT file system, that most uSD > 32 GB are using.
+
+
 ## Configration
 ### ff_conf.h
+FATFS can be configured in ff_conf.h
+
 ### uSD_conf.h
-
-
+the uSDFS port should be configured in uSD_config.h
+(more to come)
 
 
 
