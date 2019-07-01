@@ -29,14 +29,13 @@ Meanwhile there has been some work done by both Bill and ChaN, but as the approa
 
 I have selected FATFS for the port as it has already implemented the exFAT file system, that most uSD > 32 GB are using.
 
+## Usage
+To include the uSDFS file system use
+
+`#include "uSDFS.h"`
 
 ## Configration
-### ff_conf.h
-FATFS can be configured in ff_conf.h
-
-### uSD_conf.h
-the uSDFS port should be configured in uSD_config.h
-(more to come)
+See Configuration page on how to configure uSDFS
 
 
 
